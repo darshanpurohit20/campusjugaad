@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF6E9">
+<title>CampusJugaad — every jugaad a student needs, free</title>
+<meta name="description" content="35+ free student tools that run entirely in your browser: exam photo resizer, PDF merge & compress, attendance bunk calculator, CGPA, QR, JSON and more. No sign-up. Files never leave your device.">
+<meta property="og:title" content="CampusJugaad — college students, thank me later">
+<meta property="og:description" content="35+ free tools for students. Exam photo resizer, PDF tools, bunk calculator, CGPA & more. No sign-up, files never uploaded.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23F2A007'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' font-family='sans-serif' font-weight='900' fill='%231A1611'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#/"><span class="logo-badge">J</span> Campus<em>Jugaad</em></a>
+  <nav class="top-nav">
+    <button class="kbd-btn" id="searchBtn" aria-label="Search tools"><span class="search-label">Search tools</span><span class="search-icon" aria-hidden="true">⌕</span> <kbd>Ctrl K</kbd></button>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">◐</button>
+    <a class="gh" href="https://github.com/darshanpurohit20/campusjugaad" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="sticker s1">no sign-up</div>
+    <div class="sticker s2">files never uploaded</div>
+    <div class="sticker s3">100% free</div>
+    <h1>college students,<br><span class="hl">thank me later.</span></h1>
+    <p class="sub"><strong id="toolCount">35+</strong> free tools for the exact headaches of student life — exam-form photos, portal-sized PDFs, bunk maths, CGPA panic. Everything runs <b>in your browser</b>. Nothing is uploaded, ever.</p>
+    <div class="hero-search">
+      <input id="heroSearch" type="search" placeholder="Try “photo 20kb”, “bunk”, “merge pdf”…" autocomplete="off">
+    </div>
+    <div class="drop" id="dropZone" role="button" tabindex="0" aria-label="Upload a file to get tool suggestions">
+      <b>Drop a file here</b><span class="drop-hint"> — or tap to upload. We’ll suggest the right tool. It stays on your device.</span>
+      <input type="file" id="dropInput" hidden>
+      <div id="dropSuggest"></div>
+    </div>
+    <div class="stats">
+      <div><b id="statTools">–</b><span>tools</span></div>
+      <div><b>₹0</b><span>forever</span></div>
+      <div><b>0</b><span>uploads</span></div>
+      <div><b>0</b><span>sign-ups</span></div>
+    </div>
+  </section>
+
+  <section class="cats" id="cats"></section>
+  <section id="toolGrid"></section>
+
+  <section class="why">
+    <h2>Why this exists</h2>
+    <p>Every student has opened a sketchy site at 11:58 pm to shrink a photo to “20 KB, 3.5 × 4.5 cm” before a form deadline — dodging pop-ups, watermarks and paywalls. CampusJugaad puts all of that in one bookmark. Your files are processed by your own browser, so a photo of your signature never touches a server.</p>
+    <p class="made">Made by <a href="https://github.com/darshanpurohit20" target="_blank" rel="noopener">Darshan Purohit</a> · final-year B.Tech IT, Mumbai · open source (MIT)</p>
+  </section>
+</main>
+
+<main id="toolView" hidden>
+  <button class="back" id="backBtn">← All tools</button>
+  <h1 id="toolTitle"></h1>
+  <p id="toolDesc" class="tool-desc"></p>
+  <div id="toolBody" class="tool-body"></div>
+</main>
+
+<div id="palette" hidden>
+  <div class="palette-box">
+    <input id="paletteInput" type="search" placeholder="Search tools…" autocomplete="off">
+    <div id="paletteResults"></div>
+  </div>
+</div>
+
+<nav class="bottom-nav" aria-label="Quick actions">
+  <a href="#/"><span aria-hidden="true">⌂</span>Home</a>
+  <button type="button" id="bottomSearch"><span aria-hidden="true">⌕</span>Search</button>
+  <a href="#/tool/photo-resizer"><span aria-hidden="true">🪪</span>Photo</a>
+  <a href="#/tool/pdf-merge"><span aria-hidden="true">📄</span>PDF</a>
+  <a href="#/tool/bunk"><span aria-hidden="true">🎓</span>Bunk</a>
+</nav>
+
+<footer> CampusJugaad · free forever · your files never leave your device · <a href="https://github.com/darshanpurohit20/campusjugaad" target="_blank" rel="noopener">source on GitHub</a></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
