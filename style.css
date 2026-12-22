@@ -41,7 +41,24 @@ main{max-width:1080px;margin:0 auto;padding:24px 20px 60px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
 .card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:18px;box-shadow:4px 4px 0 var(--ink);text-decoration:none;color:var(--ink);transition:transform .12s}
 .card:hover{transform:translate(-2px,-2px) rotate(-.4deg);box-shadow:7px 7px 0 var(--ink)}
-.card .ic{font-size:28px}
+.card .ic{display:grid;place-items:center;width:46px;height:46px;background:color-mix(in srgb,var(--marigold) 32%,var(--card));border:2px solid var(--line);border-radius:12px;box-shadow:3px 3px 0 var(--ink);color:var(--ink)}
+.ic-svg{width:24px;height:24px;flex:none}
+.cat-title{display:flex;align-items:center;gap:10px}
+.cat-ic{width:26px;height:26px;color:var(--teal);flex:none}
+.chip-ic{width:16px;height:16px;vertical-align:-3px;margin-right:6px}
+.cats button.active .chip-ic{color:var(--marigold)}
+.title-ic{display:inline-grid;place-items:center;width:52px;height:52px;vertical-align:-12px;margin-right:14px;background:color-mix(in srgb,var(--marigold) 32%,var(--card));border:2.5px solid var(--line);border-radius:14px;box-shadow:4px 4px 0 var(--ink);color:var(--ink)}
+.title-ic .ic-svg{width:28px;height:28px}
+.pal-ic{width:20px;height:20px;flex:none;color:var(--teal)}
+.inline-ic{width:17px;height:17px;vertical-align:-3px;color:var(--teal)}
+.nav-ic{width:19px;height:19px;vertical-align:-4px}
+.nav-ic-sm{width:15px;height:15px}
+.drop-ic{display:grid;place-items:center;width:44px;height:44px;margin:0 auto 8px;background:var(--card);border:2px solid var(--line);border-radius:12px;box-shadow:3px 3px 0 var(--ink);color:var(--teal)}
+.drop-svg{width:22px;height:22px}
+.bottom-ic{width:22px;height:22px}
+.back{display:inline-flex;align-items:center;gap:6px}
+.drop a{display:inline-flex;align-items:center;gap:7px}
+#paletteResults a{align-items:center}
 .card h3{margin:10px 0 6px;font-size:17px}
 .card p{margin:0;color:var(--muted);font-size:14px;line-height:1.45}
 .tag{display:inline-block;margin-top:10px;font-family:"JetBrains Mono";font-size:11px;background:color-mix(in srgb,var(--marigold) 30%,var(--card));border:1.5px solid var(--line);padding:2px 8px;border-radius:999px;color:var(--ink)}
@@ -88,7 +105,7 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:2px solid va
   .gh{display:none}
   .kbd-btn,.icon-btn{min-width:44px;min-height:44px;padding:8px 10px;display:inline-grid;place-items:center}
   .kbd-btn kbd,.search-label{display:none}
-  .search-icon{display:inline;font-size:20px;line-height:1}
+  .search-icon{display:inline-grid;place-items:center;line-height:0}
   main{padding:16px 14px 44px}
   .hero{padding:30px 0 18px}
   .hero h1{font-size:clamp(38px,11.5vw,52px)}
@@ -106,7 +123,7 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:2px solid va
   .grid{grid-template-columns:1fr 1fr;gap:10px}
   .card{padding:13px 12px;border-radius:14px;box-shadow:3px 3px 0 var(--ink)}
   .card:hover{transform:none;box-shadow:3px 3px 0 var(--ink)}
-  .card .ic{font-size:24px}
+  .card .ic{width:40px;height:40px;border-radius:11px}.card .ic .ic-svg{width:21px;height:21px}
   .card h3{font-size:15px;line-height:1.25;margin:8px 0 5px}
   .card p{font-size:12.5px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .tag{font-size:10px;margin-top:8px}
@@ -140,7 +157,7 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:2px solid va
   footer{padding:24px 16px 34px;font-size:14px;line-height:1.6}
   .bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(10px);border-top:2px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
   .bottom-nav a,.bottom-nav button{flex:1;min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:none;border:none;color:var(--ink);font-size:11.5px;font-weight:700;text-decoration:none}
-  .bottom-nav span{font-size:19px;line-height:1}
+  .bottom-nav span{display:grid;place-items:center;line-height:0}
   .bottom-nav a:active,.bottom-nav button:active{background:color-mix(in srgb,var(--marigold) 35%,transparent)}
 }
 @media(max-width:380px){

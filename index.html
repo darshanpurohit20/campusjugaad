@@ -19,9 +19,9 @@
 <header class="top">
   <a class="logo" href="#/"><span class="logo-badge">J</span> Campus<em>Jugaad</em></a>
   <nav class="top-nav">
-    <button class="kbd-btn" id="searchBtn" aria-label="Search tools"><span class="search-label">Search tools</span><span class="search-icon" aria-hidden="true">⌕</span> <kbd>Ctrl K</kbd></button>
-    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">◐</button>
-    <a class="gh" href="https://github.com/darshanpurohit20/campusjugaad" target="_blank" rel="noopener">GitHub ↗</a>
+    <button class="kbd-btn" id="searchBtn" aria-label="Search tools"><span class="search-label">Search tools</span><span class="search-icon"><svg class="nav-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span> <kbd>Ctrl K</kbd></button>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode"><svg class="nav-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20Z" fill="currentColor" stroke="none"/></svg></button>
+    <a class="gh" href="https://github.com/darshanpurohit20/campusjugaad" target="_blank" rel="noopener">GitHub <svg class="nav-ic nav-ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
   </nav>
 </header>
 
@@ -36,7 +36,7 @@
       <input id="heroSearch" type="search" placeholder="Try “photo 20kb”, “bunk”, “merge pdf”…" autocomplete="off">
     </div>
     <div class="drop" id="dropZone" role="button" tabindex="0" aria-label="Upload a file to get tool suggestions">
-      <b>Drop a file here</b><span class="drop-hint"> — or tap to upload. We’ll suggest the right tool. It stays on your device.</span>
+      <span class="drop-ic"><svg class="drop-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg></span><b>Drop a file here</b><span class="drop-hint"> — or tap to upload. We’ll suggest the right tool. It stays on your device.</span>
       <input type="file" id="dropInput" hidden>
       <div id="dropSuggest"></div>
     </div>
@@ -59,7 +59,7 @@
 </main>
 
 <main id="toolView" hidden>
-  <button class="back" id="backBtn">← All tools</button>
+  <button class="back" id="backBtn"><svg class="nav-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> All tools</button>
   <h1 id="toolTitle"></h1>
   <p id="toolDesc" class="tool-desc"></p>
   <div id="toolBody" class="tool-body"></div>
@@ -73,11 +73,11 @@
 </div>
 
 <nav class="bottom-nav" aria-label="Quick actions">
-  <a href="#/"><span aria-hidden="true">⌂</span>Home</a>
-  <button type="button" id="bottomSearch"><span aria-hidden="true">⌕</span>Search</button>
-  <a href="#/tool/photo-resizer"><span aria-hidden="true">🪪</span>Photo</a>
-  <a href="#/tool/pdf-merge"><span aria-hidden="true">📄</span>PDF</a>
-  <a href="#/tool/bunk"><span aria-hidden="true">🎓</span>Bunk</a>
+  <a href="#/"><span><svg class="bottom-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 22v-8h6v8"/></svg></span>Home</a>
+  <button type="button" id="bottomSearch"><span><svg class="bottom-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>Search</button>
+  <a href="#/tool/photo-resizer"><span><svg class="bottom-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 16.5c.6-1.4 1.7-2 3-2s2.4.6 3 2"/><path d="M15 9h4M15 13h4"/></svg></span>Photo</a>
+  <a href="#/tool/pdf-merge"><span><svg class="bottom-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M4 6H2v14a2 2 0 0 0 2 2"/></svg></span>PDF</a>
+  <a href="#/tool/bunk"><span><svg class="bottom-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></span>Bunk</a>
 </nav>
 
 <footer> CampusJugaad · free forever · your files never leave your device · <a href="https://github.com/darshanpurohit20/campusjugaad" target="_blank" rel="noopener">source on GitHub</a></footer>

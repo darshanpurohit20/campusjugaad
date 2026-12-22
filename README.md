@@ -1,4 +1,4 @@
-# CampusJugaad 🎓
+# CampusJugaad
 
 **college students, thank me later.**
 
